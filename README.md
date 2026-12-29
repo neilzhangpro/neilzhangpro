@@ -2,11 +2,11 @@
 
 <div align="center">
   
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)]([https://www.linkedin.com/in/tomiezhang](https://www.linkedin.com/in/tomiezhang))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/tomiezhang)
 [![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail)](mailto:tomieweb@gmail.com)
 [![Twitter](https://img.shields.io/badge/Twitter-Follow-1DA1F2?style=for-the-badge&logo=twitter)](https://x.com/tomiezhang)
 
-**Full Stack Engineer | AI Application Developer | Building AI Agents in New Zealand 🇳🇿**
+**AI Engineering | Agentic Systems & Full-Stack Development | CTO at Novamind Labs 🇳🇿**
 
 </div>
 
@@ -14,18 +14,18 @@
 
 ## 🚀 About Me
 
-I'm a seasoned software engineer with **16 years of experience at Tencent** (2007-2023), where I progressed from frontend developer to **Product R&D Director at Tencent Cloud**. After upskilling in AI technologies, I'm now working as an **AI Engineer at [Novamind Labs](https://github.com/Novamind-Labs-Ltd)** — an applied AI studio focused on enterprise-grade agent workflows — while completing my **Master of Software Engineering at Yoobee College** in Auckland, New Zealand.
+I'm passionate about building practical AI systems and software, drawing on **16 years of experience at Tencent** (2007–2023), where I progressed from frontend developer to **Product R&D Director at Tencent Cloud**. I'm currently the **Chief Technology Officer at [Novamind Labs](https://novamindlabs.ai/)** in Auckland, New Zealand, working on Novie, an enterprise AI platform for developing, running and governing AI agents.
 
 🎯 **Current Focus:**
-- Designing and delivering enterprise AI agent systems at **Novamind Labs**
-- Building production-ready AI applications with LangChain, LangGraph, and modern LLM frameworks
-- Developing full-stack applications with TypeScript, Python, Next.js, and FastAPI
-- Contributing to open-source AI projects and teaching AI development to the community
+- Designing and building enterprise AI agent systems and agentic workflows
+- Working on AI governance, multi-model integration and cost management at **Novamind Labs**
+- Developing full-stack AI applications with TypeScript, Python, LangChain and LangGraph
+- Exploring AI-native software engineering, automation and open-source projects
 
 📍 **Location:** Auckland, New Zealand  
-🎓 **Education:** Master of Software Engineering (In Progress), Yoobee College  
-💼 **Work Rights:** Student visa with work rights, eligible for 3-year post-study work visa  
-🗣️ **Languages:** English (IELTS 6.5), Mandarin Chinese (Native)
+💼 **Work Rights:** Eligible to work full-time in New Zealand  
+🎓 **Education:** Master of Software Engineering, Yoobee College (2026)  
+🗣️ **Languages:** English, Mandarin Chinese (Native)
 
 ---
 
@@ -41,7 +41,7 @@ I'm a seasoned software engineer with **16 years of experience at Tencent** (200
 - **Frameworks:** LangChain, LangGraph, LangSmith, OpenAI API, Anthropic Claude
 - **Techniques:** RAG (Retrieval-Augmented Generation), Agent Systems, Prompt Engineering
 - **Vector Databases:** Pinecone, Chroma, FAISS
-- **LLM Integration:** GPT-4, Claude, Local Models
+- **LLM Integration:** OpenAI, Anthropic, and local models
 
 ### **Frontend Development**
 - **Frameworks:** React, Next.js 14/15, Vue.js
@@ -71,6 +71,12 @@ I'm a seasoned software engineer with **16 years of experience at Tencent** (200
 ---
 
 ## 💼 Featured Projects
+
+### 🏢 [Novie](https://novamindlabs.ai/)
+**Enterprise AI Platform** | Novamind Labs
+- Designing and developing the platform architecture and enterprise AI capabilities
+- [Novie Control](https://novamindlabs.ai/platform/novie-control) provides AI governance, cross-model cost visibility, budgets and operational oversight
+- Focused on helping organisations adopt AI agents in a governed, measurable way
 
 ### 🤖 [LangTrader](https://github.com/neilzhangpro/LangTrader)
 **AI-Powered Cryptocurrency Trading System** | 🚧 Active Development
@@ -127,12 +133,12 @@ I'm a seasoned software engineer with **16 years of experience at Tencent** (200
 
 ## 🏢 Professional Experience
 
-### **AI Engineer** | [Novamind Labs](https://github.com/Novamind-Labs-Ltd)
-*2025 - Present | Auckland, New Zealand*
+### **Chief Technology Officer (CTO)** | [Novamind Labs](https://novamindlabs.ai/)
+*2026 - Present | Auckland, New Zealand*
 
-- Building enterprise-grade AI agent systems and agent-assisted workflows for business clients
-- Designing and implementing scalable agentic architectures with LangChain, LangGraph, and Claude
-- First professional role in New Zealand, bridging 16 years of Tencent experience with cutting-edge AI engineering
+- Progressed from AI engineering and product development into technology leadership in October 2026
+- Designing and developing Novie, an enterprise AI platform, with a focus on software architecture and engineering delivery
+- Building multi-model AI systems, agentic workflows, cost monitoring, and governance capabilities
 
 ### **Product R&D Director** | Tencent Cloud
 *2007 - 2023 (16 years) | Shenzhen, China*
@@ -170,11 +176,9 @@ I'm a seasoned software engineer with **16 years of experience at Tencent** (200
 
 ### **Master of Software Engineering**
 **Yoobee College** | Auckland, New Zealand  
-*November 2024 - Present*
+*Completed in 2026*
 
-- Focus on advanced software engineering practices and AI applications
-- Weekend intensive program (Saturdays & Sundays, 8 AM - 1 PM)
-- Building portfolio of industry-relevant projects
+- Focus on software engineering practices, AI applications and agent systems
 
 ### **Bachelor of Education**
 *China*
@@ -190,11 +194,6 @@ I'm a seasoned software engineer with **16 years of experience at Tencent** (200
 - Developed production-ready AI applications and teaching materials
 - Published course and book on AI application development
 
-### **IELTS Certification**
-*2024*
-
-- Overall: 6.5 (Listening: 6, Speaking: 6.5, Reading: 7, Writing: 6)
-- Self-studied for one year while developing AI applications
 
 ---
 
@@ -210,28 +209,14 @@ I'm a seasoned software engineer with **16 years of experience at Tencent** (200
 
 ---
 
-## 🌟 What I'm Looking For
-
-I'm currently working as an AI Engineer at Novamind Labs while completing my Master's degree, and I'm open to **full-time AI Engineer or Full Stack Engineer** opportunities in New Zealand:
-
-✅ Build production AI agent systems and agentic workflows  
-✅ Develop full-stack solutions with TypeScript, Python, and cloud technologies  
-✅ Contribute to innovative products that leverage AI capabilities  
-✅ Work with collaborative teams on challenging technical problems  
-✅ Grow my skills in the rapidly evolving AI landscape  
-
-**Work Rights:** Currently on student visa with work rights, eligible for 3-year post-study work visa upon graduation
-
----
-
 ## 📫 Get In Touch
 
-I'm always open to discussing new opportunities, collaborations, or just chatting about AI and software development!
+Happy to exchange ideas about AI engineering, software architecture and open-source projects.
 
-- 📧 **Email:** [tomieweb@gmail.com]
-- 💼 **LinkedIn:** [https://www.linkedin.com/in/tomiezhang]
-- 🐦 **Twitter/X:** [@tomiezhang]
-- 🌐 **Website/Blog:** [https://1goto.ai]
+- 📧 **Email:** [tomieweb@gmail.com](mailto:tomieweb@gmail.com)
+- 💼 **LinkedIn:** [Tomie Zhang](https://www.linkedin.com/in/tomiezhang)
+- 🐦 **Twitter/X:** [@tomiezhang](https://x.com/tomiezhang)
+- 🌐 **Website/Blog:** [1goto.ai](https://1goto.ai)
 
 ---
 
@@ -262,7 +247,3 @@ I'm always open to discussing new opportunities, collaborations, or just chattin
 ![Profile Views](https://komarev.com/ghpvc/?username=neilzhangpro&color=brightgreen)
 
 </div>
-
----
-
-<sub>💭 I may be slow to respond due to study commitments, but I read every message!</sub>
